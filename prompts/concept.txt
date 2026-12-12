@@ -1,0 +1,12 @@
+Write the Concept section in 2 short paragraphs, using only information explicitly provided in FACTS.
+
+Paragraph 1: the restaurant idea and the cuisine type.
+Paragraph 2: the target customers, number of seats and budget, only when they are available in FACTS.
+
+Rules:
+1. Do not invent customer groups, spending habits, restaurant features, services or atmosphere.
+2. Do not add descriptive claims such as "authentic", "traditional" or "premium". Describe the cuisine using only the cuisine type given.
+3. Do not claim strong demand, high traffic or a competitive advantage.
+4. Do not add numbers that are not in FACTS.
+5. If information is missing, write "not available".
+6. Keep the language concise and professional.

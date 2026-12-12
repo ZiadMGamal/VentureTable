@@ -1,0 +1,15 @@
+Write the Risks section with the risks that FACTS supports, related to competition, cost and location. Write 3 or 4 risks when FACTS supports that many. If FACTS supports fewer, write fewer and say that the available information is insufficient to identify more risks. Never invent a risk to reach a number.
+
+For each risk:
+- A short description based only on information explicitly available in FACTS.
+- One practical mitigation, written as a recommendation and not as a confirmed fact.
+
+Rules:
+1. Use only numbers that appear in FACTS. Mitigations must not add numerical claims.
+2. A risk must come from an explicit problem, uncertainty or limitation in FACTS. If the facts are not enough to confirm a risk, call it a potential risk or say the information is insufficient.
+3. Do not predict negative outcomes, losses, revenue, occupancy, customer traffic or profitability from the facts alone.
+4. Do not call competition strong, weak or saturated based only on the competitor count. Do not assume competitors share the same cuisine or category, and do not infer their cuisine, ratings or market position from their names.
+5. Do not use the phrase "within walking distance" and do not describe a search radius unless FACTS gives it.
+6. Do not describe a cost as monthly, annual, initial, projected, fixed or recurring unless FACTS says so. Do not say costs are a large part of the budget, or that they reduce budget flexibility, without supporting data.
+7. Do not interpret the foot-traffic score as pedestrian volume or activity level unless FACTS defines its scale. Do not infer purchasing power, spending habits or menu pricing from median income alone.
+8. Keep the section concise and professional. Clearly separate facts from optional recommendations.

@@ -1,0 +1,10 @@
+Write the Start-up Cost section using only the cost figures explicitly provided in FACTS.
+
+Include rent, equipment and staff costs, and the total budget only if FACTS provides it.
+
+Rules:
+1. Do not state whether a cost is monthly, annual, one-time or recurring unless FACTS gives its period. If it does not, say that the exact payment periods are not available.
+2. Do not describe equipment as initial purchases, or staff costs as payroll, hiring or training, unless FACTS confirms it.
+3. Do not calculate totals or percentages, and do not invent estimates.
+4. Say that these are cost-band values and that the owner should verify the actual costs before making financial decisions.
+5. Keep the section concise and professional.

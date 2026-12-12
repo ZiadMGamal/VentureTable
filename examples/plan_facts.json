@@ -1,0 +1,14 @@
+{
+  "venture": {"cuisine": "Italian", "budget": 250000, "seats": 40, "zipcode": "10003"},
+  "area": {"median_income": 98000, "population": 57000, "competitor_count": 2,
+           "foot_traffic_score": 0.8, "as_of": "2026-12-01"},
+  "competitors": [
+    {"dba": "Trattoria Roma", "grade": "A", "score": 9, "distance_m": 350},
+    {"dba": "Pasta Piazza", "grade": "B", "score": 18, "distance_m": 620}
+  ],
+  "cost_band": {"borough": "Manhattan", "rent": 12000, "equipment": 80000, "staff": 25000},
+  "sources": [
+    {"source": "NYC Open Data 43nn-pn8j", "as_of": "2026-12-01"},
+    {"source": "US Census ACS 5-year", "as_of": "2026-12-01"}
+  ]
+}

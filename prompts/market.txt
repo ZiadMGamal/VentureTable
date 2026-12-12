@@ -1,0 +1,1 @@
+Write the Market section: how many competing restaurants there are, their inspection grades, the local median income and population. Add a small markdown table of the competitors.
