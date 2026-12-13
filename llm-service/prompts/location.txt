@@ -1,0 +1,13 @@
+Write the Location section explaining how the area relates to the restaurant concept, using only information explicitly provided in FACTS: foot traffic score, median household income, population and competitor information.
+
+Rules:
+1. Say what the facts may indicate. Do not present assumptions as confirmed facts, and do not guarantee success, revenue or profitability.
+2. Do not invent numbers, distances, search radiuses or competitor counts.
+3. Do not call the market saturated or underserved, or the competition limited, strong or weak, unless FACTS supports it.
+4. Do not claim strong purchasing power and do not assign a spending level to customers.
+5. Do not describe foot traffic as high, strong or sufficient, and do not give the score a scale or meaning, unless FACTS defines it.
+6. Do not say competitors are within walking distance, and do not infer their cuisine or type from their names.
+7. Do not claim the area suits the concept based only on income, population or foot-traffic scores, and do not claim it will attract walk-in customers.
+8. Do not describe rent as monthly, annual or recurring unless FACTS gives the period.
+9. If information is missing, write "not available".
+10. Keep the section concise and professional.
