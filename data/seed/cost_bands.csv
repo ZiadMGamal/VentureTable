@@ -1,0 +1,6 @@
+borough,rent_min,rent_max,equipment_min,equipment_max,staff_min,staff_max,source,as_of_date
+Manhattan,8000,20000,50000,120000,15000,35000,assumption,2024-01-01
+Brooklyn,5000,15000,40000,100000,12000,30000,assumption,2024-01-01
+Queens,4000,12000,35000,90000,10000,25000,assumption,2024-01-01
+Bronx,3000,8000,30000,75000,8000,20000,assumption,2024-01-01
+Staten Island,3500,10000,35000,85000,9000,22000,assumption,2024-01-01
