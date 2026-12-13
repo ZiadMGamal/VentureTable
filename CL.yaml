@@ -1,0 +1,22 @@
+# VentureTable - one-command run
+# Install deps: pip install -r requirements.txt
+# Run:        uvicorn main:app --reload
+# Open:       http://localhost:8000
+
+server:
+  host: 0.0.0.0
+  port: 8000
+  reload: true
+
+env:
+  DB_BACKEND: sqlite
+  DATABASE_URL: sqlite+aiosqlite:///venturetable.db
+  LLM_MODE: mock
+  LLM_USE_FAKE: "true"
+
+commands:
+  install: pip install -r requirements.txt
+  run: uvicorn main:app --reload
+  seed: python scripts/seed_db.py
+  test: pytest -q
+  build_frontend: cd frontend && npm run build
